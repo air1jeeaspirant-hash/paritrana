@@ -1,0 +1,5 @@
+ultralytics
+mediapipe
+opencv-python
+streamlit
+pyttsx3

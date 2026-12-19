@@ -1,0 +1,22 @@
+# Virtual environment & Python cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded model weights (auto-downloaded on first run)
+yolov8n.pt
+models/*.pt
+models/*.task
+models/*.tmp
+
+# Local sample videos & exported alert logs
+sample_videos/*.mp4
+sample_videos/*.avi
+sample_videos/*.mov
+sample_videos/*.mkv
+paritrana_alert_log*.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
